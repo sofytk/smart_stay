@@ -122,7 +122,6 @@ summary:focus-visible {
   font-weight: 600;
 }
 
-/* Центральная стеклянная карточка */
 .glass-card {
   width: 100%;
   flex: 1;
@@ -139,7 +138,6 @@ summary:focus-visible {
   -webkit-backdrop-filter: blur(22px);
 }
 
-/* Шапка внутри карточки */
 .card-header {
   display: flex;
   align-items: center;
@@ -203,7 +201,6 @@ summary:focus-visible {
   background: var(--bubble-cream);
 }
 
-/* Лента сообщений */
 .chat-feed {
   flex: 1;
   overflow-y: auto;
@@ -222,7 +219,7 @@ summary:focus-visible {
   border-radius: 999px;
 }
 
-/* Приветственный блок (когда сообщений нет) */
+
 .welcome-block {
   margin: auto 0;
   padding: 20px 8px;
@@ -270,7 +267,6 @@ summary:focus-visible {
   border-color: rgba(255, 239, 226, 0.45);
 }
 
-/* Сообщения (как на макете) */
 .messages-stack {
   margin-top: auto;
   display: flex;
@@ -284,7 +280,6 @@ summary:focus-visible {
   width: 100%;
 }
 
-/* Сообщение пользователя — справа, вытянутая кремовая пилюля */
 .message-row.user {
   align-items: flex-end;
 }
@@ -302,7 +297,6 @@ summary:focus-visible {
   white-space: pre-wrap;
 }
 
-/* Ответ ассистента — слева, крупный кремовый скругленный прямоугольник */
 .message-row.assistant {
   align-items: flex-start;
 }
@@ -362,7 +356,6 @@ summary:focus-visible {
   line-height: 1.45;
 }
 
-/* Индикатор загрузки и ошибки */
 .loading-line {
   display: inline-flex;
   align-items: center;
@@ -412,7 +405,6 @@ summary:focus-visible {
   cursor: pointer;
 }
 
-/* Поле ввода внизу ("Спросить") */
 .composer-wrap {
   padding-top: 8px;
 }
@@ -623,7 +615,6 @@ summary:focus-visible {
   background: rgba(185, 65, 55, 0.38);
 }
 
-/* Модальное окно связи с сотрудником */
 .dialog-backdrop {
   position: fixed;
   z-index: 50;
@@ -749,9 +740,6 @@ summary:focus-visible {
   border: 0;
 }
 
-/* =========================================================
-   АДАПТИВ ПОД МОБИЛЬНЫЕ УСТРОЙСТВА (до 600px)
-   ========================================================= */
 @media (max-width: 600px) {
   .app-shell {
     width: 100%;
@@ -809,7 +797,6 @@ summary:focus-visible {
 
   .composer textarea {
     font-size: 16px;
-    /* предотвращает авто-зум на iOS Safari */
   }
 
   .privacy-caption {

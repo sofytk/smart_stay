@@ -7,6 +7,6 @@ data/*.json
 .env*
 !.env.example
 npm-debug.log*
-prompts/*
+prompts/AGENTS.md
 docs/
 .DS_Store
